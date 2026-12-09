@@ -1,11 +1,14 @@
 name: Copa Carlos Scanavino, aguas abiertas en Playa Titanes
 date: 2027-01-09
+time: "10:00"
 sport: swim
 city: Los Titanes
 venue: Playa Titanes
-organizer: Liga Nacional de Natación Máster
+distances: ["2,4 km", "1,2 km"]
+organizer: Liga Nacional de Natación Máster y Club Titanes/La Tuna
 links:
-  site: https://natacionmasteruruguay.com/
+  site: https://natacionmasteruruguay.com/convocatoriaaguas-abiertas-playa-los-titanescopa-carlos-scanavino/
+  register: https://forms.gle/5Y8eVU2pSCHAgYeq7
 description:
-  es: Prueba de aguas abiertas de la Liga Nacional de Natación Máster en la Playa Titanes, Canelones, el sábado 9 de enero de 2027. El sitio de la Liga la anuncia en «Próximos eventos» como «Sábado 9 de enero, Copa Carlos Scanavino»; el año no figura, pero el 9 de enero cae en sábado en 2027 y la edición de enero de 2026 ya se nadó. Distancias, horario e inscripción todavía no se publicaron.
-  en: Open-water event of the Liga Nacional de Natación Máster at Playa Titanes, Canelones, on Saturday 9 January 2027. The league's site lists it under "Próximos eventos" as "Sábado 9 de enero, Copa Carlos Scanavino"; it gives no year, but 9 January falls on a Saturday in 2027 and the January 2026 edition has already been swum. Distances, start time and registration are not published yet.
+  es: "Primera Copa Carlos Scanavino de la Liga Nacional de Natación Máster y el Club Titanes/La Tuna en la Playa Titanes, Canelones, el sábado 9 de enero de 2027, a 40 años de la primera travesía en esa playa. Largada 10:00. Travesía oficial de 2.400 m, por categorías y con copa por equipos, y promocional de 1.200 m. Cuesta $500 para afiliados a la Liga y socios del club y $1.000 para el resto; inscripción hasta el 6 de enero, cupo de 200. Con mal tiempo pasa al 10 o al 16 de enero."
+  en: "First Copa Carlos Scanavino of the Liga Nacional de Natación Máster and Club Titanes/La Tuna at Playa Titanes, Canelones, on Saturday 9 January 2027, 40 years after the first swim on that beach. Start at 10:00. Official 2,400 m swim, by categories and with a team cup, and a 1,200 m promotional swim. It costs $500 for league and club members and $1,000 for others; registration until 6 January, 200 places. In bad weather it moves to 10 or 16 January."

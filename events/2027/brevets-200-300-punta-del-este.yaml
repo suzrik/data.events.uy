@@ -1,14 +1,17 @@
 name: Brevets y Randos Punta del Este
 date: 2027-01-09
 end_date: 2027-01-10
+time: "06:00"
 sport: [road, gravel]
-city: Punta del Este
-distances: [300 km, 200 km, 100 km]
+city: Maldonado
+venue: Campus de Maldonado
+distances: [300 km, 200 km, 120 km, 100 km]
 organizer: Randonneurs Uruguay
 links:
-  site: https://rando.uy/calendario/
+  site: https://rando.uy/punta2027/
   instagram: https://www.instagram.com/randonneurs.uy/
   facebook: https://www.facebook.com/randonneurs.uy
+  register: https://rando.uy/inscripciones/?lang=es-UY&event=punta-del-este-09-10-01-2027
 description:
-  es: Brevets de Randonneurs Uruguay en Punta del Este, el sábado 9 y el domingo 10 de enero. El calendario de la organización anuncia seis recorridos, un BRM de 300 km, tres BRM de 200 km (uno de ruta, uno de gravel/MTB y uno sin aclaración) y dos randos de 100 km, de ruta y de gravel/MTB. Son salidas de larga distancia no competitivas. Faltan el punto de partida, los horarios, qué recorrido sale cada día y la apertura de inscripciones.
-  en: Brevets by Randonneurs Uruguay in Punta del Este, on Saturday 9 and Sunday 10 January. The organizer's calendar lists six routes, a 300 km BRM, three 200 km BRMs (one on road, one on gravel/MTB and one not specified) and two 100 km randos, on road and on gravel/MTB. These are non-competitive long-distance rides. The start point, the times, which route runs on which day and the opening of registration are still to come.
+  es: "Brevets y randos de Randonneurs Uruguay desde el Campus de Maldonado, el sábado 9 y el domingo 10 de enero de 2027, rumbo al faro de José Ignacio. El sábado hay randos de 100 km de ruta y 120 km de gravel o MTB, BRM de 200 km de ruta y de gravel o MTB y BRM de 300 km; el domingo, BRM de 200 km de ruta. Salidas no competitivas, de 6:00 a 7:00 según el programa (el encabezado dice 6:30). De 20 a 50 dólares (combo de dos días, 70); inscripción hasta el 2 de enero."
+  en: "Brevets and randos by Randonneurs Uruguay from the Campus de Maldonado, on Saturday 9 and Sunday 10 January 2027, out to the José Ignacio lighthouse. Saturday has a 100 km road rando, a 120 km gravel or MTB rando, 200 km BRMs on road and on gravel/MTB and a 300 km BRM; Sunday, a 200 km road BRM. Non-competitive rides, starting 6:00 to 7:00 per the programme (the header says 6:30). 20 to 50 dollars (two-day combo, 70); registration until 2 January."

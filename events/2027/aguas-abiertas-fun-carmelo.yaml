@@ -1,11 +1,13 @@
-name: Aguas Abiertas FUN, Carmelo
+name: Carmelo Aguas Abiertas
 date: 2027-01-09
-status: tentative
+time: "15:30"
 sport: swim
 city: Carmelo
-organizer: Federación Uruguaya de Natación
+venue: Carmelo Rowing Club
+distances: [5 km, "2,5 km", 1 km]
+organizer: Carmelo Rowing Club y Federación Uruguaya de Natación
 links:
-  site: https://www.fun.org.uy/calendario
+  site: https://gestiontecnica.viniluscrm.com/api/publico/evento/195/convocatoria-pdf
 description:
-  es: Fecha del calendario de aguas abiertas de la Federación Uruguaya de Natación, en Carmelo, Colonia, el sábado 9 de enero de 2027. El calendario de la federación la muestra como pendiente de confirmación; la hora de largada, las distancias y la inscripción todavía no están publicadas.
-  en: A date on the Uruguayan Swimming Federation's open-water calendar, in Carmelo, Colonia, on Saturday 9 January 2027. The federation's calendar lists it as pending confirmation; the start time, distances and registration are not published yet.
+  es: "Travesía de aguas abiertas en el Carmelo Rowing Club, Carmelo, Colonia, el sábado 9 de enero de 2027 a las 15:30, con ratificación a las 14:30. Organizan el club y la Federación Uruguaya de Natación; la oficial de 5.000 m y la máster de 2.500 m puntúan para el Campeonato Nacional; la promocional de 1.000 m, no. Cuesta $850 hasta el 31 de diciembre y $950 después; inscripción por EVENTRACK hasta el 8 de enero, no el día de la prueba."
+  en: "Open-water swim at Carmelo Rowing Club, Carmelo, Colonia, on Saturday 9 January 2027 at 15:30, with check-in at 14:30. It is run by the club and the Uruguayan Swimming Federation; the official 5,000 m and the 2,500 m masters swim score for the national championship; the 1,000 m promotional swim does not. It costs $850 until 31 December and $950 after; registration on EVENTRACK until 8 January, not on the day."

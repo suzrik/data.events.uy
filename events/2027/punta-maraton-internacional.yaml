@@ -1,11 +1,15 @@
 name: Punta Maratón Internacional
 date: 2027-01-16
+time: "09:00"
 sport: swim
 city: Punta del Este
 venue: Playa Mansa, parada 9
+distances: ["7,5 km", "2,5 km", "1,25 km"]
 organizer: Travesías Uruguay
 links:
-  instagram: https://www.instagram.com/p/DebwreQzmcP/
+  site: https://accesofacil.com/event/Punta-Maraton-Internacional-de-Aguas-Abiertas/info
+  instagram: https://www.instagram.com/travesiasuruguay/
+  register: https://ticketfacil.uy/event/Punta-Maraton-Internacional-de-Aguas-Abiertas/registerToEvent/
 description:
-  es: Fecha de la Travesías Uruguay Open Water Series 2027, temporada de aguas abiertas que va de diciembre a marzo, el sábado 16 de enero de 2027, en Punta del Este; el calendario de la Federación Uruguaya de Natación la ubica en la parada 9 de la Playa Mansa. La hora de largada, las distancias y la inscripción todavía no están publicadas.
-  en: A date of the Travesías Uruguay Open Water Series 2027, an open-water season running from December to March, on Saturday 16 January 2027, in Punta del Este; the Uruguayan Swimming Federation calendar places it at stop 9 of Playa Mansa. The start time, distances and registration are not published yet.
+  es: "Punta Maratón Internacional de Aguas Abiertas, fecha de la Travesías Uruguay Open Water Series, temporada de diciembre a marzo, el sábado 16 de enero de 2027 en la parada 9 de la Playa Mansa, Punta del Este. Hay Élite de 7.500 m, Máster de 2.500 m y Sprint de 1.250 m; charla a las 8:45 y largada a las 9:00. La inscripción cuesta $2.000, en TicketFácil."
+  en: "Punta Maratón Internacional de Aguas Abiertas, a date of the Travesías Uruguay Open Water Series, a season running from December to March, on Saturday 16 January 2027 at stop 9 of Playa Mansa, Punta del Este. There is a 7,500 m Elite, a 2,500 m Masters and a 1,250 m Sprint; briefing at 8:45 and start at 9:00. Entry costs $2,000, on TicketFácil."
