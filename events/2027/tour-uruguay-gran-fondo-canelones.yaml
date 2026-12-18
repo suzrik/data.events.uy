@@ -1,12 +1,12 @@
 name: Tour Uruguay Gran Fondo Canelones
-date: 2027-04
-status: tentative
+date: 2027-04-11
 sport: road
 city: Ciudad de la Costa
+distances: [117 km, 60 km]
 organizer: eSport
 links:
-  site: https://toururuguay.uy/
+  site: https://esport.uy/eventos/tour-uruguay
   instagram: https://www.instagram.com/esporturuguay/
 description:
-  es: Etapa de Canelones del Tour Uruguay, el circuito de gran fondos de eSport. El sitio del Tour la ubica en abril de 2027, sin día. En 2026 la etapa se corrió en abril en Ciudad de la Costa, con Gran Fondo de 117 km y Medio Fondo de 60 km según el organizador.
-  en: Canelones stage of the Tour Uruguay, the gran fondo circuit run by eSport. The Tour's site places it in April 2027, with no day. In 2026 the stage was held in April in Ciudad de la Costa, with a 117 km Gran Fondo and a 60 km Medio Fondo according to the organizer.
+  es: Etapa de Canelones del Tour Uruguay, el circuito de gran fondos de eSport. La edición 2027 es el domingo 11 de abril de 2027, con 117 y 60 km según eSport. En 2026 la etapa se corrió en abril en Ciudad de la Costa, con Gran Fondo de 117 km y Medio Fondo de 60 km según el organizador.
+  en: Canelones stage of the Tour Uruguay, the gran fondo circuit run by eSport. The 2027 edition is on Sunday 11 April 2027, with 117 and 60 km according to eSport. In 2026 the stage was held in April in Ciudad de la Costa, with a 117 km Gran Fondo and a 60 km Medio Fondo according to the organizer.

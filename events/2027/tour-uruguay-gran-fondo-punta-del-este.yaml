@@ -1,12 +1,12 @@
 name: Tour Uruguay Gran Fondo Punta del Este
-date: 2027-12
-status: tentative
-sport: road
+date: 2027-12-05
+sport: [road, mtb]
 city: Punta del Este
+distances: [110 km, 60 km]
 organizer: eSport
 links:
-  site: https://toururuguay.uy/
+  site: https://esport.uy/eventos/tour-uruguay
   instagram: https://www.instagram.com/esporturuguay/
 description:
-  es: "Gran final de la temporada 2027 del Tour Uruguay, el circuito de gran fondos de eSport, en Punta del Este. El sitio del Tour la ubica en diciembre de 2027, sin día; el recorrido y la inscripción no están publicados. En 2026 se corrió el 6 de diciembre, con Gran Fondo de 110 km y Medio Fondo de 60 km."
-  en: "Grand final of the 2027 Tour Uruguay season, eSport's gran fondo circuit, in Punta del Este. The Tour's site places it in December 2027, with no day; course and registration are not published. In 2026 it was held on 6 December, with a 110 km Gran Fondo and a 60 km Medio Fondo."
+  es: "Gran final de la temporada 2027 del Tour Uruguay, el circuito de gran fondos de eSport, en Punta del Este. eSport la fija el domingo 5 de diciembre de 2027, con 110 y 60 km, en ruta y MTB; el recorrido y la inscripción no están publicados. En 2026 se corrió el 6 de diciembre, con Gran Fondo de 110 km y Medio Fondo de 60 km."
+  en: "Grand final of the 2027 Tour Uruguay season, eSport's gran fondo circuit, in Punta del Este. eSport sets it on Sunday 5 December 2027, with 110 and 60 km, road and MTB; course and registration are not published. In 2026 it was held on 6 December, with a 110 km Gran Fondo and a 60 km Medio Fondo."

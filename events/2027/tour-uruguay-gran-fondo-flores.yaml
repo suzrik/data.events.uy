@@ -1,12 +1,12 @@
 name: Tour Uruguay Gran Fondo Flores
-date: 2027-11
-status: tentative
+date: 2027-11-07
 sport: road
 city: Trinidad
+distances: [117 km, 60 km]
 organizer: eSport
 links:
-  site: https://toururuguay.uy/
+  site: https://esport.uy/eventos/tour-uruguay
   instagram: https://www.instagram.com/esporturuguay/
 description:
-  es: "Etapa de Flores del Tour Uruguay, el circuito de gran fondos de eSport, en Trinidad. El sitio del Tour la ubica en noviembre de 2027, sin día; el recorrido y la inscripción no están publicados. En 2026 se corrió el 1 de noviembre, con Gran Fondo de 117 km y Medio Fondo de 60 km."
-  en: "Flores stage of the Tour Uruguay, eSport's gran fondo circuit, in Trinidad. The Tour's site places it in November 2027, with no day; course and registration are not published. In 2026 it was held on 1 November, with a 117 km Gran Fondo and a 60 km Medio Fondo."
+  es: "Etapa de Flores del Tour Uruguay, el circuito de gran fondos de eSport, en Trinidad. eSport la fija el domingo 7 de noviembre de 2027; el recorrido y la inscripción no están publicados. En 2026 se corrió el 1 de noviembre, con Gran Fondo de 117 km y Medio Fondo de 60 km."
+  en: "Flores stage of the Tour Uruguay, eSport's gran fondo circuit, in Trinidad. eSport sets it on Sunday 7 November 2027; course and registration are not published. In 2026 it was held on 1 November, with a 117 km Gran Fondo and a 60 km Medio Fondo."
