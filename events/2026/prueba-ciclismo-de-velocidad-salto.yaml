@@ -1,0 +1,13 @@
+name: Prueba de Ciclismo de Velocidad
+date: 2026-12-23
+time: "18:30"
+sport: road
+city: Salto
+venue: Autódromo de Salto
+distances: [60 minutos]
+links:
+  site: https://cronotracker.uy/carreras/prueba-ciclismo-de-velocidad
+  register: https://cronotracker.uy/carreras/prueba-ciclismo-de-velocidad
+description:
+  es: "Prueba de ciclismo de 60 minutos en el autódromo de Salto, el miércoles 23 de diciembre de 2026 a las 18:30, con dos categorías: más de 50 y vale todo. Es gratis, con 50 cupos por categoría e inscripción en Cronotracker, cuya página es la única fuente que encontramos; el reglamento y el recorrido no están publicados."
+  en: "A 60-minute cycling race at the Salto motor racing track, on Wednesday 23 December 2026 at 18:30, with two categories: over 50 and open to all. It is free, with 50 places per category and registration on Cronotracker, whose page is the only source we found; the rules and the course are not published."
